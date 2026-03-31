@@ -1,0 +1,278 @@
+et ca maintenant  <!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pack IA Mastery - 10$</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=Montserrat:wght@800;900&display=swap" rel="stylesheet">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        heading: ['Montserrat', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            dark: '#050505',
+                            accent: '#2563eb',
+                            gold: '#fbbf24',
+                            danger: '#ef4444',
+                            success: '#22c55e'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        .text-gradient {
+            background: linear-gradient(to right, #3b82f6, #8b5cf6);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .cta-pulse {
+            animation: pulse 2s infinite;
+        }
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+            100% { transform: scale(1); }
+        }
+        .before-after-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 10px;
+        }
+        .faq-content {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease-out;
+        }
+        .faq-item.active .faq-content {
+            max-height: 200px;
+        }
+        .faq-item.active .faq-icon {
+            transform: rotate(180deg);
+        }
+    </style>
+</head>
+<body class="bg-white text-gray-900 font-sans antialiased">
+
+    <!-- NAVIGATION -->
+    <nav class="sticky top-0 z-50 bg-white/80 backdrop-blur-md border-b border-gray-100 px-6 py-4 flex justify-between items-center">
+        <div class="font-heading font-black text-xl tracking-tighter">
+            IA<span class="text-brand-accent">MASTERY</span>
+        </div>
+        <a href="#commander" class="bg-brand-dark text-white text-xs font-bold px-4 py-2 rounded-full uppercase">Acheter maintenant</a>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <header class="pt-12 pb-16 px-6 text-center max-w-4xl mx-auto">
+        <div class="inline-block bg-blue-50 text-brand-accent text-[10px] font-black px-3 py-1 rounded-full uppercase tracking-widest mb-6 border border-blue-100">
+            ✨ REJOIGNEZ +1,200 CRÉATEURS
+        </div>
+        <h1 class="font-heading font-black text-4xl md:text-6xl leading-tight mb-6">
+            Crée des images IA <span class="text-gradient">ultra réalistes</span> en 30 secondes.
+        </h1>
+        <p class="text-lg text-gray-600 mb-10 font-medium">
+            Copie nos prompts secrets et obtiens un rendu professionnel immédiatement. Aucun abonnement requis.
+        </p>
+
+        <div class="relative max-w-md mx-auto mb-10 rounded-2xl overflow-hidden shadow-2xl border-4 border-white">
+            <img src="https://images.unsplash.com/photo-1531123897727-8f129e1688ce?q=80&w=1000&auto=format&fit=crop" 
+                 alt="Portrait IA Qualité 8K" 
+                 class="w-full h-auto">
+            <div class="absolute bottom-4 left-4 right-4 bg-black/60 backdrop-blur-md text-white text-[10px] py-2 rounded-lg border border-white/20">
+                RENDU RÉEL OBTENU AVEC LE PACK
+            </div>
+        </div>
+
+        <a href="#commander" class="cta-pulse block w-full md:w-max mx-auto bg-brand-accent text-white text-xl font-extrabold py-5 px-12 rounded-2xl shadow-xl hover:bg-blue-700 transition-all">
+            ACCÉDER AU PACK — 10$
+        </a>
+        <div class="flex items-center justify-center gap-2 mt-4">
+            <span class="text-brand-success">🛡️</span>
+            <p class="text-[10px] text-gray-500 font-bold uppercase tracking-widest">Garantie Risque Zéro : 7 Jours</p>
+        </div>
+    </header>
+
+    <!-- SECTION : PREUVE SOCIALE (TÉMOIGNAGES) -->
+    <section class="py-12 bg-white px-6">
+        <div class="max-w-4xl mx-auto">
+            <div class="grid md:grid-cols-3 gap-6">
+                <div class="bg-gray-50 p-6 rounded-2xl border border-gray-100">
+                    <div class="flex text-brand-gold mb-2 text-xs">★★★★★</div>
+                    <p class="text-sm italic text-gray-600 mb-4">"C'est bluffant. J'utilisais Midjourney depuis 2 mois sans grand succès. Ce pack a tout changé en 5 min."</p>
+                    <p class="text-xs font-bold uppercase text-brand-dark">— Marc K., Graphiste</p>
+                </div>
+                <div class="bg-gray-50 p-6 rounded-2xl border border-gray-100">
+                    <div class="flex text-brand-gold mb-2 text-xs">★★★★★</div>
+                    <p class="text-sm italic text-gray-600 mb-4">"Le rapport qualité-prix est imbattable. Les portraits sont d'un réalisme incroyable."</p>
+                    <p class="text-xs font-bold uppercase text-brand-dark">— Sarah J., Influenceuse</p>
+                </div>
+                <div class="bg-gray-50 p-6 rounded-2xl border border-gray-100">
+                    <div class="flex text-brand-gold mb-2 text-xs">★★★★★</div>
+                    <p class="text-sm italic text-gray-600 mb-4">"Reçu instantanément. Le guide bonus sur la monétisation vaut déjà les 10$ à lui seul."</p>
+                    <p class="text-xs font-bold uppercase text-brand-dark">— David L., Entrepreneur</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION : AVANT / APRÈS -->
+    <section class="py-16 px-6 bg-gray-50">
+        <div class="max-w-4xl mx-auto text-center">
+            <h2 class="font-heading font-black text-3xl mb-12 uppercase tracking-tighter italic">L'effet "Wouah" Garanti.</h2>
+            <div class="before-after-container max-w-2xl mx-auto">
+                <div class="text-left">
+                    <div class="aspect-square bg-gray-200 rounded-xl mb-3 flex items-center justify-center overflow-hidden border-2 border-gray-100">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&auto=format&fit=crop" class="w-full h-full object-cover grayscale opacity-50" alt="Sans le pack">
+                    </div>
+                    <p class="text-[10px] font-black uppercase text-gray-400 tracking-widest">Sans notre pack</p>
+                </div>
+                <div class="text-left">
+                    <div class="aspect-square bg-brand-accent rounded-xl mb-3 flex items-center justify-center overflow-hidden border-4 border-brand-accent shadow-lg">
+                        <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=400&auto=format&fit=crop" class="w-full h-full object-cover" alt="Avec le pack">
+                    </div>
+                    <p class="text-[10px] font-black uppercase text-brand-accent tracking-widest">Avec IA Mastery ✨</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION : RISQUE ZÉRO -->
+    <section class="py-12 bg-brand-success/10 border-y border-brand-success/20 px-6">
+        <div class="max-w-2xl mx-auto flex flex-col md:flex-row items-center gap-6 text-center md:text-left">
+            <div class="text-5xl">🛡️</div>
+            <div>
+                <h3 class="font-heading font-black text-xl text-brand-dark uppercase">RISQUE ZÉRO POUR VOUS</h3>
+                <p class="text-gray-700 text-sm leading-relaxed">
+                    Si après avoir testé nos prompts, vous n'obtenez pas de résultats pro, nous vous remboursons intégralement sous 7 jours. <strong>Aucune question posée.</strong>
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION : CONTENU DU PACK -->
+    <section class="py-16 px-6 bg-white">
+        <div class="max-w-2xl mx-auto">
+            <h2 class="font-heading font-black text-2xl mb-10 text-center uppercase tracking-tighter">Ce que vous débloquez :</h2>
+            <div class="space-y-4">
+                <div class="p-6 border border-gray-100 rounded-2xl flex justify-between items-center bg-gray-50">
+                    <p class="font-bold">🚀 100 Prompts Pro Ultra-Réalistes</p>
+                    <span class="text-brand-success font-black">✓</span>
+                </div>
+                <div class="p-6 border border-gray-100 rounded-2xl flex justify-between items-center bg-gray-50">
+                    <p class="font-bold">📘 Guide Complet Pas-à-Pas</p>
+                    <span class="text-brand-success font-black">✓</span>
+                </div>
+                <div class="p-6 border-2 border-brand-gold rounded-2xl flex justify-between items-center bg-yellow-50">
+                    <p class="font-bold text-brand-dark">🎁 BONUS : Gagner de l'argent avec l'IA</p>
+                    <span class="bg-brand-gold text-brand-dark text-[10px] font-black px-2 py-1 rounded">CADEAU</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION : FAQ -->
+    <section class="py-16 px-6 bg-gray-50">
+        <div class="max-w-2xl mx-auto">
+            <h2 class="font-heading font-black text-2xl text-center mb-10 uppercase tracking-tighter">Questions Fréquentes</h2>
+            <div class="space-y-3">
+                <div class="faq-item bg-white border border-gray-200 rounded-2xl transition-all cursor-pointer" onclick="toggleFAQ(this)">
+                    <div class="p-5 flex justify-between items-center">
+                        <span class="font-bold text-sm text-brand-dark">C'est facile pour un débutant ?</span>
+                        <span class="faq-icon transition-transform duration-300">▼</span>
+                    </div>
+                    <div class="faq-content px-5">
+                        <p class="pb-5 text-sm text-gray-600">Oui, c'est fait pour ça. Il suffit de copier le texte fourni et de le coller dans l'IA. Aucune expertise requise.</p>
+                    </div>
+                </div>
+                <div class="faq-item bg-white border border-gray-200 rounded-2xl transition-all cursor-pointer" onclick="toggleFAQ(this)">
+                    <div class="p-5 flex justify-between items-center">
+                        <span class="font-bold text-sm text-brand-dark">Quelles IA sont compatibles ?</span>
+                        <span class="faq-icon transition-transform duration-300">▼</span>
+                    </div>
+                    <div class="faq-content px-5">
+                        <p class="pb-5 text-sm text-gray-600">Midjourney, DALL-E, Leonardo AI, ChatGPT, et Stable Diffusion. Le pack fonctionne partout.</p>
+                    </div>
+                </div>
+                <div class="faq-item bg-white border border-gray-200 rounded-2xl transition-all cursor-pointer" onclick="toggleFAQ(this)">
+                    <div class="p-5 flex justify-between items-center">
+                        <span class="font-bold text-sm text-brand-dark">Comment je reçois le pack ?</span>
+                        <span class="faq-icon transition-transform duration-300">▼</span>
+                    </div>
+                    <div class="faq-content px-5">
+                        <p class="pb-5 text-sm text-gray-600">Instantanément par email dès que le paiement est validé. Vous recevez un lien de téléchargement direct.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION FINALE : PRIX -->
+    <section id="commander" class="py-20 px-6 bg-white">
+        <div class="max-w-md mx-auto bg-white p-10 rounded-[40px] shadow-2xl text-center border-2 border-brand-accent relative">
+            <div class="absolute -top-4 left-1/2 -translate-x-1/2 bg-brand-danger text-white text-[10px] font-black px-4 py-2 rounded-full uppercase tracking-tighter">
+                🚨 DERNIÈRE CHANCE — OFFRE LIMITÉE
+            </div>
+            
+            <p class="font-heading font-black text-sm text-gray-400 line-through mb-1 uppercase">VALEUR RÉELLE : 50$</p>
+            <p class="font-heading font-black text-7xl text-brand-dark mb-4">10$</p>
+            <p class="text-[10px] font-bold text-brand-accent uppercase mb-8 tracking-widest tracking-tighter">Paiement unique • Accès à vie</p>
+
+            <a href="https://gthilwgi.mychariow.shop/prd_1c3fko/checkout" target="_blank" class="cta-pulse block w-full bg-brand-accent text-white text-xl font-extrabold py-5 rounded-2xl shadow-lg hover:bg-blue-700 transition-all mb-4">
+                VALIDER MA COMMANDE ✨
+            </a>
+            
+            <div class="space-y-4">
+                <p class="text-[10px] text-gray-500 font-bold uppercase leading-relaxed">
+                    Accès immédiat par email • Sécurisé
+                </p>
+                <div class="flex justify-center gap-3 opacity-40 grayscale">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/5/5e/Visa_Inc._logo.svg" class="h-3" alt="Visa">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/2/2a/Mastercard-logo.svg" class="h-3" alt="Mastercard">
+                    <p class="text-[7px] font-black text-gray-500 flex items-center">MOBILE MONEY OK</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-12 bg-gray-50 border-t border-gray-100 text-center px-6">
+        <p class="text-[10px] font-black text-gray-400 uppercase tracking-[0.2em] mb-4">© 2024 IA MASTERY PRO</p>
+        <p class="text-[9px] text-gray-300 max-w-xs mx-auto leading-relaxed italic">
+            Ce site n'appartient pas à Google ou Facebook. Les résultats dépendent de votre utilisation de l'IA.
+        </p>
+    </footer>
+
+    <script>
+        function toggleFAQ(element) {
+            // Close all other FAQs
+            document.querySelectorAll('.faq-item').forEach(item => {
+                if (item !== element) item.classList.remove('active');
+            });
+            // Toggle current
+            element.classList.toggle('active');
+        }
+
+        // Smooth scroll
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
